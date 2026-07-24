@@ -1,10 +1,5 @@
-import logo_claro from "../assets/logo_claro.png";
+import logo_light from "../assets/logo_claro.png";
+import favicon_light from "../assets/light.svg";
+import favicon_dark from "../assets/dark.svg";
 
-const perfil = [
-  {
-    titulo: "Logo tema claro",
-    imagem: logo_claro,
-  },
-];
-
-export { logo_claro };
+export { logo_light, favicon_light, favicon_dark };
