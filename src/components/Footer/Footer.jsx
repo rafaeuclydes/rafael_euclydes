@@ -12,7 +12,7 @@ function Footer() {
           src={logo_light}
           alt="Logo Rafael Euclydes"
         />
-        <p>&copy; 2026 Rafael Euclydes. Todos os direitos reservados</p>
+        <p>&copy; 2026 Rafael Euclydes. Todos os direitos reservados.</p>
       </div>
       <div className="rodape__contatos">
         <IoLogoLinkedin className="rodape__icone" />

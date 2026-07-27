@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Header from "./components/Header/Header";
+import Hero from "./components/Hero/Hero";
 import Footer from "./components/Footer/Footer";
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
   return (
     <>
       <Header tema={tema} alterarTema={alterarTema} />
+      <Hero />
       <Footer />
     </>
   );

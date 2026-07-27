@@ -8,7 +8,8 @@
   --bordas: #e2e8f0;
   --primaria: #8b5cf6;
   --hover: #7c3aed;
-  --secundaria: #06b6d4;
+  --secundaria: #6d8cff;
+  --destaque: #b794ff;
 }
 
 [data-theme="dark"] {
@@ -21,5 +22,6 @@
   --bordas: #273449;
   --primaria: #8b5cf6;
   --hover: #7c3aed;
-  --secundaria: #22d3ee;
+  --secundaria: #6d8cff;
+  --destaque: #b794ff;
 }
