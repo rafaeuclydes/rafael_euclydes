@@ -81,7 +81,7 @@
   border-radius: 58% 52% 59% 40% / 60% 47% 53% 50%;
   border: 1px solid rgba(124, 92, 255, 0.15);
   z-index: 0;
-  animation: rotateCircle 50s linear infinite;
+  animation: rotateCircle 25s linear infinite;
 }
 
 @keyframes rotateCircle {
