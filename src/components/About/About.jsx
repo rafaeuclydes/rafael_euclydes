@@ -19,7 +19,7 @@ import "./About.css";
 function About() {
   return (
     <>
-      <section className="about">
+      <section id="about" className="about">
         <article className="about__description">
           <h2>
             <FaUserAstronaut className="about__icone" />
@@ -34,7 +34,7 @@ function About() {
             buscando criar aplicações modernas e bem estruturadas.
           </p>
         </article>
-        <article className="about__skills">
+        <article id="skill" className="about__skills">
           <h2>
             <IoCodeSlashSharp className="about__icone" />
             Skills

@@ -8,7 +8,7 @@
   margin: 0 auto;
   border: 2px solid var(--bordas);
   border-radius: 20px;
-  box-shadow: 1px 1px 6px 1px var(--secundaria);
+  box-shadow: 1px 1px 5px 1px var(--secundaria);
   background-color: var(--cards);
   gap: 20px;
 }
@@ -19,7 +19,7 @@
 
 .about__description,
 .about__skills {
-  padding: 20px 20px 10px 10px;
+  padding: 20px;
   color: var(--cor-textos);
   line-height: 1.5;
   text-align: justify;
