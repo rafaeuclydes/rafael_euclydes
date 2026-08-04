@@ -13,10 +13,13 @@ function Projects() {
           <h2>Projetos</h2>
           <hr />
         </div>
-        <button>
+        <a
+          href="https://github.com/rafaeuclydes?tab=repositories"
+          target="_blank"
+        >
           <IoLogoGithub className="projects__icone" />
           Ver todos no GitHub
-        </button>
+        </a>
       </div>
       <section className="projects__cards">
         {projetos.map((projetos) => (
@@ -24,8 +27,10 @@ function Projects() {
             key={projetos.id}
             imagem={projetos.imagem}
             alt={projetos.texto_imagem}
+            url={projetos.url}
             titulo={projetos.titulo}
             descricao={projetos.descricao}
+            codigo={projetos.codigo}
           />
         ))}
       </section>

@@ -23,17 +23,24 @@ function Hero() {
             experiências digitais
           </p>
           <div className="hero__botoes">
-            <button>
+            <a href="https://github.com/rafaeuclydes" target="_blank">
               <IoLogoGithub className="hero__icone" /> GitHub
-            </button>
-            <button>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rafael-euclydes-299212254"
+              target="_blank"
+            >
               <IoLogoLinkedin className="hero__icone" />
               LinkedIn
-            </button>
-            <button>
+            </a>
+            <a
+              href="/Rafael_Euclydes_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <IoNewspaperOutline className="hero__icone" />
               Currículo
-            </button>
+            </a>
           </div>
         </div>
         <div className="hero__imagem">

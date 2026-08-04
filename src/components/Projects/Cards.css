@@ -71,7 +71,7 @@
   margin-top: 15px;
 }
 
-.card__footer button {
+.card__footer a {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -81,8 +81,8 @@
   padding: 5px 7px;
   border: none;
   font-size: 16px;
-  cursor: pointer;
   font-weight: bold;
+  text-decoration: none;
 }
 
 .icone__card {

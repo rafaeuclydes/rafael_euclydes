@@ -9,15 +9,15 @@ import "./Projects.css";
 import "./Cards.css";
 import miaucat from "../../assets/miaudex.png";
 
-function Cards({ id, imagem, texto_imagem, titulo, descricao }) {
+function Cards({ id, imagem, url, texto_imagem, titulo, descricao, codigo }) {
   return (
     <article className="projects__card">
       <div className="card">
         <div className="card__imagem">
           <img src={imagem} alt={texto_imagem} />
-          <button className="card__icone">
+          <a href={url} target="_blank" className="card__icone">
             <IoArrowForwardCircle className="icone" />
-          </button>
+          </a>
         </div>
         <div className="card__texto">
           <h2>{titulo}</h2>
@@ -28,13 +28,10 @@ function Cards({ id, imagem, texto_imagem, titulo, descricao }) {
             <span>CSS</span>
           </div>
           <footer className="card__footer">
-            <button>
+            <a href={codigo} target="_blank">
               <IoLogoGithub className="icone__card" />
               Código
-            </button>
-            <button>
-              Demo <FaArrowUpRightFromSquare className="icone__card" />
-            </button>
+            </a>
           </footer>
         </div>
       </div>

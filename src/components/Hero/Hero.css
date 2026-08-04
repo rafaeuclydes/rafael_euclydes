@@ -178,7 +178,7 @@
   margin: 20px 0;
 }
 
-.hero__botoes button {
+.hero__botoes a {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -190,9 +190,10 @@
   border: 1px solid var(--cor-textos);
   font-weight: bold;
   cursor: pointer;
+  text-decoration: none;
 }
 
-.hero__botoes button:hover {
+.hero__botoes a:hover {
   background: linear-gradient(90deg, var(--primaria), var(--secundaria));
   transform: scale(1.01);
   border: transparent;

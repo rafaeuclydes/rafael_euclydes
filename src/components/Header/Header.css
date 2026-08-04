@@ -25,6 +25,10 @@
   color: var(--cor-titulos);
 }
 
+.cabecalho_id a {
+  text-decoration: none;
+}
+
 .cabecalho__logo {
   width: 60px;
 }

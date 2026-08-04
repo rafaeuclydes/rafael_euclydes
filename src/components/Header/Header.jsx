@@ -12,7 +12,9 @@ function Header({ tema, alterarTema }) {
           src={logo_light}
           alt="Logo Rafael Euclydes"
         />
-        <p>Rafael Euclydes</p>
+        <a href="#">
+          <p>Rafael Euclydes</p>
+        </a>
       </div>
 
       <nav className="cabecalho__menu">
