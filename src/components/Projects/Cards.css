@@ -43,7 +43,7 @@
 }
 
 .card__texto p {
-  color: var(--cor-textos-secundarios);
+  color: var(--cor-textos);
   height: 145px;
   text-align: justify;
 }
